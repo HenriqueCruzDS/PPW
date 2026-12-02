@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SisBibli - Autores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Autores</h1>
+    <a href="index.html">Voltar ao início</a>
+
+    <form id="formulario">
+        <input type="hidden" name="codigo">
+        <label>Nome <input type="text" name="nome" required></label>
+        <label>Nacionalidade <input type="text" name="nacionalidade"></label>
+        <button type="submit">Salvar</button>
+        <button type="button" id="cancelar">Cancelar</button>
+    </form>
+    <p id="mensagem"></p>
+
+    <table>
+        <thead>
+            <tr><th>Nome</th><th>Nacionalidade</th><th>Ações</th></tr>
+        </thead>
+        <tbody id="lista"></tbody>
+    </table>
+
+    <script type="module" src="autores.js"></script>
+</body>
+</html>

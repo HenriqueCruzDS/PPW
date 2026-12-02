@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SisBibli - Empréstimos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Empréstimos</h1>
+    <a href="index.html">Voltar ao início</a>
+
+    <form id="formulario">
+        <input type="hidden" name="codigo">
+        <label>Nome do leitor <input type="text" name="nomeLeitor" required></label>
+        <label>Livro
+            <select name="livroId" required>
+                <option value="">Selecione um livro</option>
+            </select>
+        </label>
+        <button type="submit">Salvar</button>
+        <button type="button" id="cancelar">Cancelar</button>
+    </form>
+    <p id="mensagem"></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Leitor</th><th>Livro</th><th>Autor</th>
+                <th>Empréstimo</th><th>Devolução</th><th>Ações</th>
+            </tr>
+        </thead>
+        <tbody id="lista"></tbody>
+    </table>
+
+    <script type="module" src="emprestimos.js"></script>
+</body>
+</html>

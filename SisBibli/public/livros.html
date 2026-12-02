@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SisBibli - Livros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Livros</h1>
+    <a href="index.html">Voltar ao início</a>
+
+    <form id="formulario">
+        <input type="hidden" name="codigo">
+        <label>Título <input type="text" name="titulo" required></label>
+        <label>Ano de publicação <input type="number" name="anoPublicacao" min="1" required></label>
+        <label>Autor
+            <select name="autorId" required>
+                <option value="">Selecione um autor</option>
+            </select>
+        </label>
+        <button type="submit">Salvar</button>
+        <button type="button" id="cancelar">Cancelar</button>
+    </form>
+    <p id="mensagem"></p>
+
+    <table>
+        <thead>
+            <tr><th>Título</th><th>Ano</th><th>Autor</th><th>Disponível</th><th>Ações</th></tr>
+        </thead>
+        <tbody id="lista"></tbody>
+    </table>
+
+    <script type="module" src="livros.js"></script>
+</body>
+</html>

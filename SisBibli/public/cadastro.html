@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SisBibli - Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>SisBibli</h1>
+    <form id="form-cadastro">
+        <label>E-mail <input type="email" name="email" required></label>
+        <label>Senha <input type="password" name="senha" required minlength="6"></label>
+        <button type="submit">Criar conta</button>
+    </form>
+    <button id="google" type="button">Cadastrar com Google</button>
+    <p id="mensagem"></p>
+    <p>Já tem conta? <a href="login.html">Entrar</a></p>
+    <script type="module" src="cadastro.js"></script>
+</body>
+</html>
